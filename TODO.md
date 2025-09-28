@@ -1,0 +1,4 @@
+- [x] Update email_form.php with Bootstrap styling for consistency
+- [x] Modify Admin.php dashboard method to fetch and pass users data
+- [x] Replace Reports card in admin_dashboard.php with Email form content
+- [x] Test the changes
